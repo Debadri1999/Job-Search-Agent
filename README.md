@@ -35,3 +35,5 @@ Open the frontend dev server URL in a browser; the dashboard works in demo mode 
 - **Frontend:** Push to `main`; the GitHub Action builds and deploys to GitHub Pages. Or run `cd frontend && npm run build && npm run deploy` (requires `gh-pages` and repo remote).
 - **Backend:** Connect the `backend/` folder to Vercel (or use the repo root and set “Root Directory” to `backend`). Add env vars from `backend/.env.example`. Set `ALLOWED_ORIGINS=https://debadri1999.github.io` so the live frontend can call the API.
 
+
+
